@@ -34,6 +34,17 @@ gsap.from(".anim2",{
 });
 // Shery.imageEffect("#img-text img",{
 //     style:3,
-//     debug:true,
+//     // config: ,
+//     debug:true
     
 // })
+// gsap.from("#picture img",{
+//     y:50,
+//     opacity:0,
+//     duration:1,
+//     ease:Power3,
+//     scrollTrigger:{
+//         trigger:#picture,
+//     }
+    
+// });
